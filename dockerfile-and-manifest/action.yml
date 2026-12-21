@@ -1,0 +1,5 @@
+name: Docker fixture
+description: Docker action with a manifest.
+runs:
+  using: docker
+  image: Dockerfile

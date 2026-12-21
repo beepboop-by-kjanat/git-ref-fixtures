@@ -1,0 +1,13 @@
+name: Reusable fixture
+on:
+  workflow_call:
+    inputs:
+      master-input:
+        type: string
+        required: false
+permissions: {}
+jobs:
+  fixture:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo master

@@ -1,0 +1,10 @@
+name: Reference fixture
+description: Composite action at the master commit of the reference fixture.
+inputs:
+  master-input:
+    description: Declared only at the master commit.
+runs:
+  using: composite
+  steps:
+    - run: echo master
+      shell: bash
